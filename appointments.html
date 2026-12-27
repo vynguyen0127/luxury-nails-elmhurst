@@ -1,33 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Luxury Nails | Appointments</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lobster&family=Dancing+Script&family=Montserrat:wght@400;700&display=swap">
-    <script src="js/navbar.js" defer></script>
-    <script src="js/gallery.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=swap">
     <link rel="stylesheet" href="styles.css">
+    <script src="js/navbar.js" defer></script>
+    <!-- Safari blocks the embedded booking page, so send it there directly -->
+    <script>var is_safari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent); if (is_safari) { document.location.href='https://booking.spacepos.net/?id=KNUdb1!55Y4='}</script>
 </head>
 <body>
-    <header>
-        <h1>Luxury Nails</h1>
-    </header>
+    <header id="site-header"></header>
 
-    <nav id="navbar" src="js/navbar.js"></nav>
-
-    <section>
-        <script>var is_safari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent); if (is_safari) { document.location.href='https://booking.spacepos.net/?id=KNUdb1!55Y4='}</script><iframe src='https://booking.spacepos.net/?id=KNUdb1!55Y4=' style='width: 100%; height: 800px; margin-top: 10px; border: none;'></iframe>
-    </section>
+    <main>
+        <section class="page-title">
+            <h1>Make an Appointment</h1>
+            <p>Booking not loading? <a href="https://booking.spacepos.net/?id=KNUdb1!55Y4=">Open the booking page</a></p>
+        </section>
+        <section class="booking">
+            <iframe title="Book an appointment" src="https://booking.spacepos.net/?id=KNUdb1!55Y4="></iframe>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2024 Luxury Nails. All rights reserved.</p>
-        <p><a class="privacy-link" href="privacy.html">Privacy Policy</a></p>
-        <a href="https://www.facebook.com/profile.php?id=100088541352438"  target="_blank"><img class="icon" src="src/fb_logo.png"></a>
-        <a href="https://www.instagram.com/luxurynailselmhurst?igsh=bnZncTJoNGJxMGc2" target="_blank"><img class="icon" src="src/ig_logo.png"></a>
+        <div class="footer-main">
+            <a class="brand" href="/">Luxury Nails</a>
+            <p>181 IL-83, Elmhurst, IL 60126<br><a href="tel:+16308330209">(630) 833-0209</a></p>
+            <p><a href="https://www.facebook.com/profile.php?id=100088541352438" target="_blank" rel="noopener">Facebook</a><br><a href="https://www.instagram.com/luxurynailselmhurst?igsh=bnZncTJoNGJxMGc2" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div class="footer-end">
+            <p>&copy; 2024 Luxury Nails. All rights reserved.</p>
+            <p><a class="privacy-link" href="privacy.html">Privacy Policy</a></p>
+        </div>
     </footer>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
 </body>
 </html>

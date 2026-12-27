@@ -1,293 +1,279 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Luxury Nails | Services</title>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lobster&family=Dancing+Script&family=Montserrat:wght@400;700&display=swap">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-        <script src="js/navbar.js" defer></script>
-        <script src="js/index.js" defer></script>
-        <link rel="stylesheet" href="styles.css">
-        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    </head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Luxury Nails | Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <script src="js/navbar.js" defer></script>
+</head>
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    
-    <script>AOS.init()</script>
+    <header id="site-header"></header>
 
-    <script id="replace_with_navbar" src="js/navbar.js"></script>
+    <main>
+        <section class="page-title">
+            <h1>Services</h1>
+            <p>To make an appointment, <a href="appointments.html">click here</a></p>
+        </section>
+        <nav class="jump" aria-label="Service categories">
+            <a href="#manicures">Manicures</a>
+            <a href="#pedicures">Pedicures</a>
+            <a href="#kids">Kids 10 &amp; Under</a>
+            <a href="#nail_enhancements">Nail Enhancements</a>
+            <a href="#waxing">Waxing</a>
+            <a href="#extras">Extra</a>
+        </nav>
 
-    <section>
-        <h2>To make an appointment, <a href="appointments.html">click here</a></h2>
-    </section>
-    <section class="services">
-        <h1>Services</h1>
-        <div data-aos="zoom-in" class="service" id="manicures">
-            <h2>Manicures</h2>
-            <hr>
-            <p class="service-name">Basic Manicure</p>
-            <p class="service-price">$25</p>
-            <hr>
-            <p class="service-name">Signature Manicure</p>
-            <p class="service-price">$30</p>
-            <hr>
-            <p class="service-name">Dazzle Manicure</p>
-            <p class="service-price">$35</p>
-            <hr>
-            <p class="service-name">Clear Color - No Chip Manicure</p>
-            <p class="service-price">$40</p>
-            <hr>
-            <p class="service-name">Color - No Chip Manicure</p>
-            <p class="service-price">$43</p>
-            <hr>
-        </div>
+        <section class="service" id="manicures">
+            <header>
+                <h2>Manicures</h2>
+            </header>
+            <ul>
+                <li>
+                    <div class="service-line"><span class="service-name">Basic Manicure</span><span class="service-price">$25</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Signature Manicure</span><span class="service-price">$30</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Dazzle Manicure</span><span class="service-price">$35</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Clear Color - No Chip Manicure</span><span class="service-price">$40</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Color - No Chip Manicure</span><span class="service-price">$43</span></div>
+                </li>
+            </ul>
+        </section>
 
-        <!-- Repeat the structure for additional services -->
-        
-        <div data-aos="zoom-in" class="service" id="pedicures">
-            <h2>Pedicures</h2>
-            <hr>
-<p class="service-name">BASIC Pedicure</p>
-<p class="service-price">$35 | $55 Gel</p>
-<p class="service-description">Foot soak, shaping of the nails, cuticle care, quick heel buffing, light massage & warm towel (30 min). *Scrape off dead skin on heels for an extra $5</p>
-<hr>
+        <section class="service" id="pedicures">
+            <header>
+                <h2>Pedicures</h2>
+            </header>
+            <ul>
+                <li>
+                    <div class="service-line"><span class="service-name">BASIC Pedicure</span><span class="service-price">$35 | $55 Gel</span></div>
+                    <p class="service-description">Foot soak, shaping of the nails, cuticle care, quick heel buffing, light massage &amp; warm towel (30 min). *Scrape off dead skin on heels for an extra $5</p>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">EXFOLIATE Pedicure</span><span class="service-price">$40 | $60 Gel</span></div>
+                    <p class="service-description">Includes basic pedicure and sugar scrub removal. *Scrape off dead skin on heels for an extra $5</p>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">SIGNATURE Pedicure</span><span class="service-price">$45 | $65 Gel</span></div>
+                    <p class="service-description">Includes sugar scrub and dead skin scraping. Foot soak, shaping of the nails, cuticle care, heel buffing, exfoliating scrub, lotion/ oil massage &amp; warm towel wrap (40 min).</p>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">AROMA Pedicure</span><span class="service-price">$55 | $75 Gel</span></div>
+                    <p class="service-description">Includes signature pedicure, callus softening treatment (if needed), exfoliating scrub, detox mask, lower leg and foot massage &amp; warm towel wrap (50 min).</p>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">LUXURY Pedicure</span><span class="service-price">$70 | $90 Gel</span></div>
+                    <p class="service-description">Includes our signature pedicure, callus softening treatment (if needed), exfoliating scrub, moisturizing mask, paraffin wax, hot stone massage &amp; warm towel wrap (60 min).</p>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">CBD Pedicure</span><span class="service-price">$75 | $95 Gel</span></div>
+                    <p class="service-description">Includes our signature pedicure, callus softening treatment (if needed), exfoliating scrub, moisturizing mask, paraffin wax, hot stone massage &amp; warm towel wrap (60 min).</p>
+                </li>
+            </ul>
+        </section>
 
-<p class="service-name">EXFOLIATE Pedicure</p>
-<p class="service-price">$40 | $60 Gel</p>
-<p class="service-description">Includes basic pedicure and sugar scrub removal. *Scrape off dead skin on heels for an extra $5</p>
-<hr>
+        <section class="service" id="kids">
+            <header>
+                <h2>Kids 10 &amp; Under</h2>
+                <p>Children 10 years and younger will be discounted from regular price. Please confirm before beginning service.</p>
+            </header>
+            <ul>
+                <li>
+                    <div class="service-line"><span class="service-name">Basic Mani</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Basic Pedi</span><span class="service-price">$25</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Polish Change Toe</span><span class="service-price">$12</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Polish Change Hand</span><span class="service-price">$8</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Basic Mani &amp; Pedi</span><span class="service-price">$40</span></div>
+                </li>
+            </ul>
+        </section>
 
-<p class="service-name">SIGNATURE Pedicure</p>
-<p class="service-price">$45 | $65 Gel</p>
-<p class="service-description">Includes sugar scrub and dead skin scraping. Foot soak, shaping of the nails, cuticle care, heel buffing, exfoliating scrub, lotion/ oil massage & warm towel wrap (40 min).</p>
-<hr>
+        <section class="service" id="nail_enhancements">
+            <header>
+                <h2>Nail Enhancements</h2>
+            </header>
+            <ul class="long">
+                <li>
+                    <div class="service-line"><span class="service-name">Builder gel - fill</span><span class="service-price">$58</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Toes - full set</span><span class="service-price">$70</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">No chip - fill</span><span class="service-price">$50</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">No chip - full set</span><span class="service-price">$60</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Builder gel overlay</span><span class="service-price">$70</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Dip ombre</span><span class="service-price">$65</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Ombre - full set</span><span class="service-price">$75</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Dip powder</span><span class="service-price">$50</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Dip full-set</span><span class="service-price">$60</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Gel x - full set</span><span class="service-price">$70</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Pink - fill</span><span class="service-price">$40</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Pink &amp; white - fill</span><span class="service-price">$55</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Pink &amp; white - full set</span><span class="service-price">$70</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Nail repair</span><span class="service-price">$5</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Gel x - fill</span><span class="service-price">$58</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Builder gel - full set</span><span class="service-price">$75</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Gel color - full set</span><span class="service-price">$60</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Gel color - fill</span><span class="service-price">$50</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Reg polish - full set</span><span class="service-price">$50</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Reg polish - fill</span><span class="service-price">$40</span></div>
+                </li>
+            </ul>
+        </section>
 
-<p class="service-name">AROMA Pedicure</p>
-<p class="service-price">$55 | $75 Gel</p>
-<p class="service-description">Includes signature pedicure, callus softening treatment (if needed), exfoliating scrub, detox mask, lower leg and foot massage & warm towel wrap (50 min).</p>
-<hr>
+        <section class="service" id="waxing">
+            <header>
+                <h2>Waxing</h2>
+            </header>
+            <ul>
+                <li>
+                    <div class="service-line"><span class="service-name">Half Leg Waxing &amp; Up</span><span class="service-price">$35+</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Full Leg Waxing &amp; Up</span><span class="service-price">$65+</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Under Arm Waxing &amp; Up</span><span class="service-price">$25+</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Face Wax &amp; Up</span><span class="service-price">from $45+</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Chin Wax</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Upper &amp; Lower Lip</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Upper Lip</span><span class="service-price">$10</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Eyebrows</span><span class="service-price">$15</span></div>
+                </li>
+            </ul>
+        </section>
 
-<p class="service-name">LUXURY Pedicure</p>
-<p class="service-price">$70 | $90 Gel</p>
-<p class="service-description">Includes our signature pedicure, callus softening treatment (if needed), exfoliating scrub, moisturizing mask, paraffin wax, hot stone massage & warm towel wrap (60 min).</p>
-<hr>
+        <section class="service" id="extras">
+            <header>
+                <h2>Extra</h2>
+            </header>
+            <ul class="long">
+                <li>
+                    <div class="service-line"><span class="service-name">Dazzle</span><span class="service-price">$10</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Nail Designs</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Soak Off</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Paraffin</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">No Chip Add On Any Service</span><span class="service-price">$20</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">No Chip Gel Polish Change Toes</span><span class="service-price">$30</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">No Chip Gel Polish Change Hand</span><span class="service-price">$30</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Polish Change Toes</span><span class="service-price">$18</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Polish Change Hand</span><span class="service-price">$12</span></div>
+                    <p class="service-description">File and polish.</p>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Nail Fix</span><span class="service-price">$5+</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">French tip</span><span class="service-price">$10+</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Special Shape</span><span class="service-price">$7</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Chrome</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Cateye</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Airbrush Ombre</span><span class="service-price">$15</span></div>
+                </li>
+                <li>
+                    <div class="service-line"><span class="service-name">Multiple Polish</span><span class="service-price">$5</span></div>
+                </li>
+            </ul>
+        </section>
+    </main>
 
-<p class="service-name">CBD Pedicure</p>
-<p class="service-price">$75 | $95 Gel</p>
-<p class="service-description">Includes our signature pedicure, callus softening treatment (if needed), exfoliating scrub, moisturizing mask, paraffin wax, hot stone massage & warm towel wrap (60 min).</p>
-<hr>
-        </div>
-
-        <div data-aos="zoom-in" class="service" id="kids">
-            <h2>Kids 10 & Under</h2>
-            <p>Children 10 years and younger will be discounted from regular price. Please confirm before beginning service.</p>
-            <hr>
-            <p class="service-name">Basic Mani</p>
-<p class="service-price">$15</p>
-<hr>
-
-<p class="service-name">Basic Pedi</p>
-<p class="service-price">$25</p>
-<hr>
-
-<p class="service-name">Polish Change Toe</p>
-<p class="service-price">$12</p>
-<hr>
-
-<p class="service-name">Polish Change Hand</p>
-<p class="service-price">$8</p>
-<hr>
-
-<p class="service-name">Basic Mani &amp; Pedi</p>
-<p class="service-price">$40</p>
-<hr>
-
-        </div>
-
-        <div data-aos="zoom-in" class="service" id="nail_enhancements">
-            <h2>Nail Enhancements</h2>
-            <hr>
-<p class="service-name">Builder gel - fill</p>
-<p class="service-price">$58</p>
-<hr>
-
-<p class="service-name">Toes - full set</p>
-<p class="service-price">$70</p>
-<hr>
-
-<p class="service-name">No chip - fill</p>
-<p class="service-price">$50</p>
-<hr>
-
-<p class="service-name">No chip - full set</p>
-<p class="service-price">$60</p>
-<hr>
-
-<p class="service-name">Builder gel overlay</p>
-<p class="service-price">$70</p>
-<hr>
-
-<p class="service-name">Dip ombre</p>
-<p class="service-price">$65</p>
-<hr>
-
-<p class="service-name">Ombre - full set</p>
-<p class="service-price">$75</p>
-<hr>
-
-<p class="service-name">Dip powder</p>
-<p class="service-price">$50</p>
-<hr>
-
-<p class="service-name">Dip full-set</p>
-<p class="service-price">$60</p>
-<hr>
-
-<p class="service-name">Gel x - full set</p>
-<p class="service-price">$70</p>
-<hr>
-
-<p class="service-name">Pink - fill</p>
-<p class="service-price">$40</p>
-<hr>
-
-<p class="service-name">Pink &amp; white - fill</p>
-<p class="service-price">$55</p>
-<hr>
-
-<p class="service-name">Pink &amp; white - full set</p>
-<p class="service-price">$70</p>
-<hr>
-
-<p class="service-name">Nail repair</p>
-<p class="service-price">$5</p>
-<hr>
-
-<p class="service-name">Gel x - fill</p>
-<p class="service-price">$58</p>
-<hr>
-
-<p class="service-name">Builder gel - full set</p>
-<p class="service-price">$75</p>
-<hr>
-
-<p class="service-name">Gel color - full set</p>
-<p class="service-price">$60</p>
-<hr>
-
-<p class="service-name">Gel color - fill</p>
-<p class="service-price">$50</p>
-<hr>
-
-<p class="service-name">Reg polish - full set</p>
-<p class="service-price">$50</p>
-<hr>
-
-<p class="service-name">Reg polish - fill</p>
-<p class="service-price">$40</p>
-<hr>
-        </div>
-
-        <div data-aos="zoom-in" class="service" id="waxing">
-            <h2>Waxing</h2>
-            <hr>
-            <p class="service-name">Half Leg Waxing & Up</p>
-            <p class="service-price">$35+</p>
-            <hr>
-            <p class="service-name">Full Leg Waxing & Up</p>
-            <p class="service-price">$65+</p>
-            <hr>
-            <p class="service-name">Under Arm Waxing & Up</p>
-            <p class="service-price">$25+</p>
-            <hr>
-            <p class="service-name">Face Wax & Up</p>
-            <p class="service-price">from $45+</p>
-            <hr>
-            <p class="service-name">Chin Wax</p>
-            <p class="service-price">$15</p>
-            <p class="service-description"></p>
-            <hr>
-            <p class="service-name">Upper & Lower Lip</p>
-            <p class="service-price">$15</p>
-            <p class="service-description"></p>
-            <hr>
-            <p class="service-name">Upper Lip</p>
-            <p class="service-price">$10</p>
-            <p class="service-description"></p>
-            <hr>
-            <p class="service-name">Eyebrows</p>
-            <p class="service-price">$15</p>
-            <p class="service-description"></p>
-            <hr>
-        </div>
-
-        <div data-aos="zoom-in" class="service" id="extras">
-            <h2>Extra</h2>
-            <hr>
-            <p class="service-name">Dazzle</p>
-            <p class="service-price">$10</p>
-            <hr>
-            <p class="service-name">Nail Designs</p>
-            <p class="service-price">$15</p>
-            <hr>
-            <p class="service-name">Soak Off</p>
-            <p class="service-price">$15</p>
-            <hr>
-            <p class="service-name">Paraffin</p>
-            <p class="service-price">$15</p>
-            <hr>
-            <p class="service-name">No Chip Add On Any Service</p>
-            <p class="service-price">$20</p>
-            <hr>
-            <p class="service-name">No Chip Gel Polish Change Toes</p>
-            <p class="service-price">$30</p>
-            <hr>
-            <p class="service-name">No Chip Gel Polish Change Hand</p>
-            <p class="service-price">$30</p>
-            <hr>
-            <p class="service-name">Polish Change Toes</p>
-            <p class="service-price">$18</p>
-            <hr>
-            <p class="service-name">Polish Change Hand</p>
-            <p class="service-price">$12</p>
-            <p class="service-description">File and polish.</p>
-            <hr>
-            <p class="service-name">Nail Fix</p>
-            <p class="service-price">$5+</p>
-            <hr>
-            <p class="service-name">French tip</p>
-            <p class="service-price">$10+</p>
-            <hr>
-            <p class="service-name">Special Shape</p>
-            <p class="service-price">$7</p>
-            <hr>
-            <p class="service-name">Chrome</p>
-            <p class="service-price">$15</p>
-            <hr>
-            <p class="service-name">Cateye</p>
-            <p class="service-price">$15</p>
-            <hr>
-            <p class="service-name">Airbrush Ombre/p>
-            <p class="service-price">$15</p>
-            <hr>
-            <p class="service-name">Multiple Polish</p>
-            <p class="service-price">$5</p>
-            <hr>
-        </div>
-
-        <!-- Repeat the structure for additional services -->
-
-        <!-- Add more services up to Service 6 -->
-    </section>
     <footer>
-        <p>&copy; 2024 Luxury Nails. All rights reserved.</p>
-        <p><a class="privacy-link" href="privacy.html">Privacy Policy</a></p>
-        <a href="https://www.facebook.com/profile.php?id=100088541352438"  target="_blank"><img class="icon" src="src/fb_logo.png"></a>
-        <a href="https://www.instagram.com/luxurynailselmhurst?igsh=bnZncTJoNGJxMGc2" target="_blank"><img class="icon" src="src/ig_logo.png"></a>
+        <div class="footer-main">
+            <a class="brand" href="/">Luxury Nails</a>
+            <p>181 IL-83, Elmhurst, IL 60126<br><a href="tel:+16308330209">(630) 833-0209</a></p>
+            <p><a href="https://www.facebook.com/profile.php?id=100088541352438" target="_blank" rel="noopener">Facebook</a><br><a href="https://www.instagram.com/luxurynailselmhurst?igsh=bnZncTJoNGJxMGc2" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div class="footer-end">
+            <p>&copy; 2024 Luxury Nails. All rights reserved.</p>
+            <p><a class="privacy-link" href="privacy.html">Privacy Policy</a></p>
+        </div>
     </footer>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
 </body>
 </html>

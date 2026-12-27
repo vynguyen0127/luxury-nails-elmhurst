@@ -1,92 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Luxury Nails | Gallery</title>
-        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lobster&family=Dancing+Script&family=Montserrat:wght@400;700&display=swap">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-        <link rel="stylesheet" href="styles.css">
-      </head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Luxury Nails | Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <script src="js/navbar.js" defer></script>
+</head>
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    
-    <script id="replace_with_navbar" src="js/navbar.js"></script>
+    <header id="site-header"></header>
 
-    <section>
-        <h1>Gallery</h1>
-          
-        <div class="gallery" id="dynamicGallery">
-            <!-- Images will be dynamically added here -->
-        </div>
+    <main>
+        <section class="page-title">
+            <h1>Gallery</h1>
+        </section>
+        <section class="gallery-section">
+            <h2>Our nail designs</h2>
+            <div class="gallery" id="nailGallery"></div>
+        </section>
+        <section class="gallery-section">
+            <h2>Our salon</h2>
+            <div class="gallery" id="salonGallery"></div>
+        </section>
 
-        <div id="overlay" onclick="closeOverlay()">
-            <span id="closeButton" onclick="closeOverlay()">&times;</span>
-            <img id="overlayImage" src="" alt="Enlarged Image">
-        </div>
-
-        <script>
-            document.addEventListener('DOMContentLoaded', function () {
-                const dynamicGallery = document.getElementById('dynamicGallery');
-                AOS.init()
-                for (let i = 2; i <= 10; i++) {
-                    const imageSrc = `src/update-${i}.jpg`;
-                    const imageAlt = `Dreamy Nail Design ${i}`;
-
-                    const image = document.createElement('img');
-                    image.src = imageSrc;
-                    image.alt = imageAlt;
-                    image.setAttribute("data-aos","zoom-in")
-                    image.setAttribute("data-aos-duration","2000")
-                    image.onclick = function () {
-                        openOverlay(imageSrc, imageAlt);
-                    };
-
-                    dynamicGallery.appendChild(image);
-                }
-                for (let i = 1; i <= 8; i++) {
-                    const imageSrc = `src/new-${i}.jpg`;
-                    const imageAlt = `Dreamy Nail Design ${i}`;
-
-                    const image = document.createElement('img');
-                    image.src = imageSrc;
-                    image.alt = imageAlt;
-                    image.setAttribute("data-aos","zoom-in")
-                    image.setAttribute("data-aos-duration","2000")
-                    image.onclick = function () {
-                        openOverlay(imageSrc, imageAlt);
-                    };
-
-                    dynamicGallery.appendChild(image);
-                }
-                // Example: Dynamically adding 10 images
-                for (let i = 1; i <= 20; i++) {
-                    const imageSrc = `src/nails-${i}.jpeg`;
-                    const imageAlt = `Dreamy Nail Design ${i}`;
-
-                    const image = document.createElement('img');
-                    image.src = imageSrc;
-                    image.alt = imageAlt;
-                    image.setAttribute("data-aos","zoom-in")
-                    image.setAttribute("data-aos-duration","2000")
-                    image.onclick = function () {
-                        openOverlay(imageSrc, imageAlt);
-                    };
-
-                    dynamicGallery.appendChild(image);
-                }
-            });
-        </script>
-    </section>
+        <dialog id="viewer" aria-label="Enlarged photo">
+            <img id="viewerImage" alt="">
+            <button type="button" id="viewerClose">Close</button>
+            <button type="button" id="viewerPrev">Previous</button>
+            <button type="button" id="viewerNext">Next</button>
+        </dialog>
+    </main>
 
     <footer>
-        <p>&copy; 2024 Luxury Nails. All rights reserved.</p>
-        <p><a class="privacy-link" href="privacy.html">Privacy Policy</a></p>
-        <a href="https://www.facebook.com/profile.php?id=100088541352438"  target="_blank"><img class="icon" src="src/fb_logo.png"></a>
-        <a href="https://www.instagram.com/luxurynailselmhurst?igsh=bnZncTJoNGJxMGc2" target="_blank"><img class="icon" src="src/ig_logo.png"></a>
+        <div class="footer-main">
+            <a class="brand" href="/">Luxury Nails</a>
+            <p>181 IL-83, Elmhurst, IL 60126<br><a href="tel:+16308330209">(630) 833-0209</a></p>
+            <p><a href="https://www.facebook.com/profile.php?id=100088541352438" target="_blank" rel="noopener">Facebook</a><br><a href="https://www.instagram.com/luxurynailselmhurst?igsh=bnZncTJoNGJxMGc2" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div class="footer-end">
+            <p>&copy; 2024 Luxury Nails. All rights reserved.</p>
+            <p><a class="privacy-link" href="privacy.html">Privacy Policy</a></p>
+        </div>
     </footer>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <script src="js/gallery.js"></script>
 </body>
 </html>
