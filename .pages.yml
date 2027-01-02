@@ -1,0 +1,89 @@
+# Sets up the admin editor at https://app.pagescms.org
+settings:
+  config: false # hide this file from the admin
+  content:
+    merge: true
+
+media:
+  input: src
+  output: /src
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 10MB
+
+content:
+  - name: services
+    label: Services and prices
+    type: file
+    path: data/services.json
+    format: json
+    fields:
+      - name: categories
+        label: Categories
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{name}" }
+        fields:
+          - { name: id, type: string, hidden: true }
+          - { name: name, label: Category name, type: string, required: true }
+          - { name: note, label: Note under the category name (optional), type: text }
+          - name: items
+            label: Services
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: "{name}: {price}" }
+            fields:
+              - { name: name, label: Service name, type: string, required: true }
+              - name: price
+                label: Price
+                description: "Type it as customers should see it, such as $25, $35 | $55 Gel, or $10+"
+                type: string
+                required: true
+              - { name: description, label: Description (optional), type: text }
+
+  - name: gallery
+    label: Photo gallery
+    type: file
+    path: data/gallery.json
+    format: json
+    fields:
+      - name: nails
+        label: Our nail designs
+        description: "JPG, PNG or WebP photos up to 10MB. Drag to change the order."
+        type: image
+        options: { multiple: true }
+      - name: salon
+        label: Our salon
+        type: image
+        options: { multiple: true }
+
+  - name: promotions
+    label: Promotion pop-up
+    description: "Customers see the first promotion that is switched on and within its dates."
+    type: file
+    path: data/promotions.json
+    format: json
+    fields:
+      - name: promotions
+        label: Promotions
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{title}" }
+        fields:
+          - { name: active, label: Switched on, type: boolean, default: false }
+          - { name: title, label: Headline, type: string, required: true, options: { maxlength: 60 } }
+          - { name: message, label: Message, type: text, options: { maxlength: 300 } }
+          - { name: image, label: Photo (optional), type: image }
+          - { name: button, label: Button text (optional), type: string, default: Make an Appointment, options: { maxlength: 30 } }
+          - name: link
+            label: Button goes to
+            type: select
+            default: appointments.html
+            options:
+              values:
+                - { value: appointments.html, label: Booking page }
+                - { value: services.html, label: Services }
+                - { value: gift_cards.html, label: Gift Cards }
+                - { value: contact.html, label: Contact Us }
+          - { name: start, label: First day (optional), description: Leave empty to start right away., type: date, default: "" }
+          - { name: end, label: Last day (optional), description: The pop-up stops by itself after this day., type: date, default: "" }

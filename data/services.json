@@ -1,0 +1,346 @@
+{
+  "categories": [
+    {
+      "id": "manicures",
+      "name": "Manicures",
+      "note": "",
+      "items": [
+        {
+          "name": "Basic Manicure",
+          "price": "$25",
+          "description": ""
+        },
+        {
+          "name": "Signature Manicure",
+          "price": "$30",
+          "description": ""
+        },
+        {
+          "name": "Dazzle Manicure",
+          "price": "$35",
+          "description": ""
+        },
+        {
+          "name": "Clear Color - No Chip Manicure",
+          "price": "$40",
+          "description": ""
+        },
+        {
+          "name": "Color - No Chip Manicure",
+          "price": "$43",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "pedicures",
+      "name": "Pedicures",
+      "note": "",
+      "items": [
+        {
+          "name": "BASIC Pedicure",
+          "price": "$35 | $55 Gel",
+          "description": "Foot soak, shaping of the nails, cuticle care, quick heel buffing, light massage & warm towel (30 min). *Scrape off dead skin on heels for an extra $5"
+        },
+        {
+          "name": "EXFOLIATE Pedicure",
+          "price": "$40 | $60 Gel",
+          "description": "Includes basic pedicure and sugar scrub removal. *Scrape off dead skin on heels for an extra $5"
+        },
+        {
+          "name": "SIGNATURE Pedicure",
+          "price": "$45 | $65 Gel",
+          "description": "Includes sugar scrub and dead skin scraping. Foot soak, shaping of the nails, cuticle care, heel buffing, exfoliating scrub, lotion/ oil massage & warm towel wrap (40 min)."
+        },
+        {
+          "name": "AROMA Pedicure",
+          "price": "$55 | $75 Gel",
+          "description": "Includes signature pedicure, callus softening treatment (if needed), exfoliating scrub, detox mask, lower leg and foot massage & warm towel wrap (50 min)."
+        },
+        {
+          "name": "LUXURY Pedicure",
+          "price": "$70 | $90 Gel",
+          "description": "Includes our signature pedicure, callus softening treatment (if needed), exfoliating scrub, moisturizing mask, paraffin wax, hot stone massage & warm towel wrap (60 min)."
+        },
+        {
+          "name": "CBD Pedicure",
+          "price": "$75 | $95 Gel",
+          "description": "Includes our signature pedicure, callus softening treatment (if needed), exfoliating scrub, moisturizing mask, paraffin wax, hot stone massage & warm towel wrap (60 min)."
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids 10 & Under",
+      "note": "Children 10 years and younger will be discounted from regular price. Please confirm before beginning service.",
+      "items": [
+        {
+          "name": "Basic Mani",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Basic Pedi",
+          "price": "$25",
+          "description": ""
+        },
+        {
+          "name": "Polish Change Toe",
+          "price": "$12",
+          "description": ""
+        },
+        {
+          "name": "Polish Change Hand",
+          "price": "$8",
+          "description": ""
+        },
+        {
+          "name": "Basic Mani & Pedi",
+          "price": "$40",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "nail_enhancements",
+      "name": "Nail Enhancements",
+      "note": "",
+      "items": [
+        {
+          "name": "Builder gel - fill",
+          "price": "$58",
+          "description": ""
+        },
+        {
+          "name": "Toes - full set",
+          "price": "$70",
+          "description": ""
+        },
+        {
+          "name": "No chip - fill",
+          "price": "$50",
+          "description": ""
+        },
+        {
+          "name": "No chip - full set",
+          "price": "$60",
+          "description": ""
+        },
+        {
+          "name": "Builder gel overlay",
+          "price": "$70",
+          "description": ""
+        },
+        {
+          "name": "Dip ombre",
+          "price": "$65",
+          "description": ""
+        },
+        {
+          "name": "Ombre - full set",
+          "price": "$75",
+          "description": ""
+        },
+        {
+          "name": "Dip powder",
+          "price": "$50",
+          "description": ""
+        },
+        {
+          "name": "Dip full-set",
+          "price": "$60",
+          "description": ""
+        },
+        {
+          "name": "Gel x - full set",
+          "price": "$70",
+          "description": ""
+        },
+        {
+          "name": "Pink - fill",
+          "price": "$40",
+          "description": ""
+        },
+        {
+          "name": "Pink & white - fill",
+          "price": "$55",
+          "description": ""
+        },
+        {
+          "name": "Pink & white - full set",
+          "price": "$70",
+          "description": ""
+        },
+        {
+          "name": "Nail repair",
+          "price": "$5",
+          "description": ""
+        },
+        {
+          "name": "Gel x - fill",
+          "price": "$58",
+          "description": ""
+        },
+        {
+          "name": "Builder gel - full set",
+          "price": "$75",
+          "description": ""
+        },
+        {
+          "name": "Gel color - full set",
+          "price": "$60",
+          "description": ""
+        },
+        {
+          "name": "Gel color - fill",
+          "price": "$50",
+          "description": ""
+        },
+        {
+          "name": "Reg polish - full set",
+          "price": "$50",
+          "description": ""
+        },
+        {
+          "name": "Reg polish - fill",
+          "price": "$40",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "waxing",
+      "name": "Waxing",
+      "note": "",
+      "items": [
+        {
+          "name": "Half Leg Waxing & Up",
+          "price": "$35+",
+          "description": ""
+        },
+        {
+          "name": "Full Leg Waxing & Up",
+          "price": "$65+",
+          "description": ""
+        },
+        {
+          "name": "Under Arm Waxing & Up",
+          "price": "$25+",
+          "description": ""
+        },
+        {
+          "name": "Face Wax & Up",
+          "price": "from $45+",
+          "description": ""
+        },
+        {
+          "name": "Chin Wax",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Upper & Lower Lip",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Upper Lip",
+          "price": "$10",
+          "description": ""
+        },
+        {
+          "name": "Eyebrows",
+          "price": "$15",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "name": "Extra",
+      "note": "",
+      "items": [
+        {
+          "name": "Dazzle",
+          "price": "$10",
+          "description": ""
+        },
+        {
+          "name": "Nail Designs",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Soak Off",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Paraffin",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "No Chip Add On Any Service",
+          "price": "$20",
+          "description": ""
+        },
+        {
+          "name": "No Chip Gel Polish Change Toes",
+          "price": "$30",
+          "description": ""
+        },
+        {
+          "name": "No Chip Gel Polish Change Hand",
+          "price": "$30",
+          "description": ""
+        },
+        {
+          "name": "Polish Change Toes",
+          "price": "$18",
+          "description": ""
+        },
+        {
+          "name": "Polish Change Hand",
+          "price": "$12",
+          "description": "File and polish."
+        },
+        {
+          "name": "Nail Fix",
+          "price": "$5+",
+          "description": ""
+        },
+        {
+          "name": "French tip",
+          "price": "$10+",
+          "description": ""
+        },
+        {
+          "name": "Special Shape",
+          "price": "$7",
+          "description": ""
+        },
+        {
+          "name": "Chrome",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Cateye",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Airbrush Ombre",
+          "price": "$15",
+          "description": ""
+        },
+        {
+          "name": "Multiple Polish",
+          "price": "$5",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

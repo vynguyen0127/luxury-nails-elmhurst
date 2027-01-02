@@ -271,3 +271,37 @@ footer a { color: var(--white); }
     html { scroll-behavior: auto; }
     * { transition: none !important; }
 }
+
+/* Promotion pop-up */
+.service-error { padding: 48px var(--gutter); }
+.promotion {
+    width: min(880px, calc(100vw - 32px));
+    max-width: none;
+    max-height: calc(100dvh - 32px);
+    padding: 0;
+    border: 0;
+    overflow: auto;
+    background: linear-gradient(160deg, #5c1126, var(--lacquer) 45%, var(--lacquer-deep));
+    color: var(--white);
+}
+.promotion[open] { display: flex; }
+.promotion::backdrop { background: rgb(30 4 11 / .72); }
+.promotion img { flex: 1 1 50%; width: 50%; min-height: 440px; object-fit: cover; }
+.promotion div { flex: 1 1 50%; align-self: center; padding: 76px clamp(24px, 5vw, 52px) 52px; }
+.promotion h2 { font-size: clamp(32px, 4.6vw, 48px); overflow-wrap: break-word; }
+.promotion p { margin: 20px 0 30px; font-size: 19px; color: #f3dfd8; white-space: pre-line; }
+.promotion-close { position: absolute; top: 12px; right: 12px; min-height: 44px; padding: 0 18px; border: 0; background: var(--lacquer-deep); color: var(--white); font: 400 16px var(--body); cursor: pointer; }
+.promotion-close:hover { background: var(--champagne); color: var(--lacquer-deep); }
+
+/* Admin start page */
+.admin { max-width: 820px; margin-inline: auto; padding: clamp(40px, 6vw, 80px) 20px; }
+.admin h2 { margin: 48px 0 12px; font-size: 32px; }
+.admin h2:first-child { margin-top: 0; }
+.admin li { margin-bottom: 8px; }
+
+@media (max-width: 760px) {
+    .promotion[open] { display: block; }
+    .promotion img { width: 100%; height: 34dvh; min-height: 0; }
+    .promotion div { padding: 32px 24px 36px; }
+    .promotion div:nth-last-child(2):first-child { padding-top: 72px; }
+}
