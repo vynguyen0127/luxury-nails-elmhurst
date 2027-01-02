@@ -1,7 +1,7 @@
 {
   "promotions": [
     {
-      "active": false,
+      "active": true,
       "title": "Example promotion",
       "message": "Describe your offer here. This example is switched off, so customers cannot see it.",
       "image": "/src/nails-14.jpeg",
